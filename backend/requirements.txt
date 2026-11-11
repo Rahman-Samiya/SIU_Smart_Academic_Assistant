@@ -1,0 +1,42 @@
+# Core API
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic-settings==2.7.0
+email-validator==2.2.0
+python-multipart==0.0.20
+
+# Bulk import (Excel)
+openpyxl==3.1.5
+
+# Database (MySQL 8 via PyMySQL; cryptography is needed for caching_sha2_password auth)
+SQLAlchemy==2.0.36
+PyMySQL==1.1.1
+cryptography==44.0.0
+alembic==1.14.0
+
+# Routine solvers (class + exam)
+ortools==9.15.6755
+protobuf>=6.33.5,<6.34  # shared by ortools and chromadb
+
+# PDF export (Bangla shaping via HarfBuzz; no system libraries needed on Windows)
+fpdf2==2.8.1
+uharfbuzz==0.41.0
+segno==1.6.1  # QR codes on admit cards (pure Python)
+
+# Auth
+bcrypt==4.2.1
+PyJWT==2.10.1
+
+# Testing
+pytest==8.3.4
+pytest-cov==6.0.0
+httpx==0.28.1
+
+anthropic==2.6.0  # Claude API (question generation, extraction, quiz explanations, chatbot)
+
+# Chatbot knowledge base (RAG): vector search + PDF text extraction.
+# sentence-transformers pulls in PyTorch (CPU build on Windows). On Linux, to avoid the large CUDA
+# build:  pip install torch --index-url https://download.pytorch.org/whl/cpu  before this file.
+chromadb==1.5.9
+sentence-transformers==6.2.0
+pypdf==7.0.0

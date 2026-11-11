@@ -1,0 +1,50 @@
+/*
+ * SIU design tokens (approved Step 1 direction).
+ * Values are space-separated RGB so Tailwind can apply opacity: bg-brand-green/10.
+ *   navy  - the "U": text, sidebar, headers
+ *   green - the "S": present, approved, published
+ *   sky   - the "I": scheduled classes, links, info
+ *   sun   - sunflower: "now", unread, focus (use sparingly)
+ *   danger - clashes and attendance below the limit only
+ */
+:root {
+  --bg: 243 246 245;
+  --surface: 255 255 255;
+  --sunken: 233 239 237;
+  --ink: 14 35 65;
+  --muted: 85 102 121;
+  --line: 215 224 222;
+  --navy: 14 35 65;
+  --green: 28 132 71;
+  --sky: 24 131 196;
+  --sun: 242 178 27;
+  --green-soft: 225 242 232;
+  --sky-soft: 224 239 249;
+  --sun-soft: 253 241 210;
+  --side: 14 35 65;
+  --side-ink: 214 226 240;
+  --side-muted: 142 163 189;
+  --danger: 194 65 45;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 9 19 31;
+  --surface: 15 29 46;
+  --sunken: 12 24 38;
+  --ink: 230 238 246;
+  --muted: 147 164 184;
+  --line: 32 50 74;
+  --navy: 14 35 65;
+  --green: 65 184 116;
+  --sky: 74 174 230;
+  --sun: 244 196 69;
+  --green-soft: 18 48 31;
+  --sky-soft: 16 40 60;
+  --sun-soft: 58 47 18;
+  --side: 6 14 24;
+  --side-ink: 214 226 240;
+  --side-muted: 125 144 168;
+  --danger: 240 117 96;
+  color-scheme: dark;
+}
